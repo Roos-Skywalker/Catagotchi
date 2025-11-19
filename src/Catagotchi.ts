@@ -1,20 +1,22 @@
+import Cattribute from './Cattribute.js';
+
 export default class Catagotchi {
   private catAlive : boolean;
 
   private catStatus : string;
 
-  private catHunger : number;
+  private catHunger : Cattribute;
 
-  private catMood : number;
+  private catMood : Cattribute;
 
-  private catEnergy : number;
+  private catEnergy : Cattribute;
 
   public constructor() {
     this.catAlive = true;
     this.catStatus = 'Happy';
-    this.catHunger = 0;
-    this.catMood = 10;
-    this.catEnergy = 10;
+    this.catHunger = new Cattribute(0);
+    this.catMood = new Cattribute(10);
+    this.catEnergy = new Cattribute(10);
   }
 
   /**
